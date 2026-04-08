@@ -8,6 +8,10 @@ from app.models.category import Category
 from app.models.book import Book
 from app.models.record import ReadingRecord
 
+from app.api import book
+
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI()
+
+app.include_router(book.router)
