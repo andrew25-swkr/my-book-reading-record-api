@@ -20,7 +20,7 @@ def sort_records(db: Session):
         ReadingRecord.rating.dosc()
     ).all()
 
-def mothly_stats(db: Session, month: int):
+def monthly_stats(db: Session, month: int):
     return db.query(func.count(ReadingRecord.id)).filter(
         extract("month", ReadingRecord.read_date) == month
     ).scalar()
