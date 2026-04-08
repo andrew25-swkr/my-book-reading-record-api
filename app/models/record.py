@@ -12,4 +12,4 @@ class ReadingRecord(Base):
 
     book_id = Column(Integer, ForeignKey("books.id"))
 
-    book = relationship("book", back_populates="records")
+    book = relationship("Book", back_populates="records")

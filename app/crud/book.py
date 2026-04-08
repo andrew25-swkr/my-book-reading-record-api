@@ -17,7 +17,7 @@ def search_books(db: Session, title: str):
 
 def sort_records(db: Session):
     return db.query(ReadingRecord).order_by(
-        ReadingRecord.rating.dosc()
+        ReadingRecord.rating.desc()
     ).all()
 
 def monthly_stats(db: Session, month: int):
