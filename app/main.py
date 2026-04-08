@@ -7,6 +7,7 @@ from app.models.user import User
 from app.models.category import Category
 from app.models.book import Book
 from app.models.record import ReadingRecord
+from app.models import user, category, book, record
 
 from app.api import book
 
